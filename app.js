@@ -1,6 +1,6 @@
 // 1. Supabase-Projekt anlegen und die Werte aus project settings hier eintragen.
-const SUPABASE_URL = "sb_publishable_Jn4onroL5c4H1qWHPGPpUA_0xgq2CLa";
-const SUPABASE_ANON_KEY = "";
+const SUPABASE_ANON_KEY = "sb_publishable_Jn4onroL5c4H1qWHPGPpUA_0xgq2CLa";
+const SUPABASE_URL = "https://DEIN-PROJEKT-ID.supabase.co";
 const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_ANON_KEY.startsWith("DEIN_");
 const db = configured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 let rules = [
