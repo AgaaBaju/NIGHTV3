@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nightv Regelwerk</title><link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#">NIGHTV<span>.</span></a><nav><a href="#regeln">Regelwerk</a><a href="#fraktionen">Fraktionen</a><button id="loginOpen" class="outline">Admin-Login</button></nav></header>
+<div class="hero"><div class="eyebrow">OFFIZIELLES SERVER-REGELWERK</div><h1>Nightv <em>Regelwerk</em></h1><p>Alle Regeln für ein faires und immersives Roleplay-Erlebnis.</p><div class="hero-line"></div></div>
+<main id="regeln" class="layout">
+<aside class="sidebar"><div class="side-title">INHALTSVERZEICHNIS</div><input id="search" placeholder="Regel suchen …"><div id="toc"></div></aside>
+<section class="content"><div class="section-head"><div><div class="eyebrow">NIGHTV ROLEPLAY</div><h2>Serverregeln</h2></div><span class="live">● AKTUELL</span></div><div id="rules"></div>
+<section id="fraktionen" class="frak"><div class="eyebrow">NIGHTV ROLEPLAY</div><h2>Fraktionen</h2><p>Fraktionsregeln und ergänzende Bestimmungen werden hier veröffentlicht.</p></section>
+</section></main>
+<footer>© Nightv Roleplay · Regelwerk</footer>
+<div id="loginModal" class="modal hidden"><div class="modal-card"><button class="x" id="loginClose">×</button><div class="eyebrow">GESCHÜTZTER BEREICH</div><h2>Owner Login</h2><p>Melde dich mit deinem freigeschalteten Owner-Konto an.</p><form id="loginForm"><input id="email" type="email" placeholder="E-Mail" required><input id="password" type="password" placeholder="Passwort" required><button class="primary">Anmelden</button></form><div id="loginMsg" class="msg"></div></div></div>
+<section id="admin" class="admin hidden"><div class="admin-head"><div><div class="eyebrow">NIGHTV CONTROL CENTER</div><h2>Owner Dashboard</h2></div><button id="logout" class="outline">Abmelden</button></div><div class="admin-grid"><div class="panel"><h3>Regel bearbeiten / hinzufügen</h3><form id="ruleForm"><input type="hidden" id="ruleId"><input id="ruleTitle" placeholder="Titel der Regel" required><input id="ruleCategory" placeholder="Kategorie (z. B. Allgemein)" required><textarea id="ruleBody" placeholder="Regeltext" rows="7" required></textarea><div class="actions"><button class="primary">Speichern</button><button type="button" id="newRule" class="outline">Neu</button></div></form></div><div class="panel"><h3>Vorhandene Regeln</h3><div id="adminRules"></div></div></div></section>
+<script src="app.js"></script>
+</body></html>
