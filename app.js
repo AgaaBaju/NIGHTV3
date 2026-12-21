@@ -1,7 +1,7 @@
 // 1. Supabase-Projekt anlegen und die Werte aus project settings hier eintragen.
 const SUPABASE_ANON_KEY = "sb_publishable_Jn4onroL5c4H1qWHPGPpUA_0xgq2CLa";
 const SUPABASE_URL = "https://loqiftvjexzzuzgczsxb.supabase.co";
-const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_ANON_KEY.startsWith("sb_publishable_Jn4onroL5c4H1qWHPGPpUA_0xgq2CLa");
+const configured = SUPABASE_URL.startsWith("https://") && SUPABASE_ANON_KEY.startsWith("sb_publishable_");
 const db = configured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 let rules = [
  {id:"r1",number:"§ 01",category:"Allgemein",title:"Respektvoller Umgang",body:"Behandle alle Spieler respektvoll. Beleidigungen, Diskriminierung und absichtliche Provokationen sind untersagt."},
